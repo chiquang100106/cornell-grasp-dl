@@ -1,0 +1,19 @@
+# Dataset
+data/
+
+# Model weights & checkpoints
+*.pth
+*.pt
+*.ckpt
+outputs/
+checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter & OS files
+.ipynb_checkpoints/
+.DS_Store
